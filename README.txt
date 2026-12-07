@@ -15,9 +15,14 @@ STRUKTUR
 - skills.html         Kemampuan analisis data
 - contact.html        Kontak dan minat kerja
 - assets/             style.css, app.js, screenshot, CV (PDF/HTML/DOCX)
+- docs/               Dokumen desain dan catatan teknis
+- latihan/sql/        Latihan SQL dan database latihan
+- latihan/excel/      Latihan Excel dan skrip pembuatnya
+- makalah/            Abstrak dan skrip penyusun makalah
+- pribadi/            Catatan lamaran dan catatan pribadi (tidak dipublikasikan)
 
 CATATAN
-- Excel dan Power BI ditandai sebagai "currently learning" di Skills dan CV.
+- Excel dicantumkan sebagai keterampilan aktif di Skills dan CV.
 - Angka evaluasi model (akurasi, macro-F1, cross-validation) berasal dari laporan skripsi.
 - CV yang dipakai website: assets/CV_RakhaRevanza_DataAnalyst.pdf
   (dibuat dari assets/CV_RakhaRevanza_DataAnalyst.html, print A4 satu halaman).

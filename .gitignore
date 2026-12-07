@@ -21,3 +21,6 @@ AGENTS.md
 *.env.*
 .env
 .env.*
+
+# Catatan pribadi, jangan pernah dipublikasikan
+pribadi/
