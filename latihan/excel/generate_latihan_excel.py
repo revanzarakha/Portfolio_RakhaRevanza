@@ -338,10 +338,10 @@ ws2.column_dimensions["C"].width = 35
 ws2.column_dimensions["D"].width = 55
 ws2.column_dimensions["E"].width = 52
 
-# Simpan ke D: dan Downloads
-path_d = "D:/Portfolio_IT_Rakha/Latihan_Excel_Data_Analyst_Rakha.xlsx"
+# Simpan ke latihan/excel dan Downloads
+path_repo = "D:/Portfolio_IT_Rakha/latihan/excel/Latihan_Excel_Data_Analyst_Rakha.xlsx"
 path_dl = "C:/Users/ASUS/Downloads/Latihan_Excel_Data_Analyst_Rakha.xlsx"
 
-wb.save(path_d)
+wb.save(path_repo)
 wb.save(path_dl)
-print(f"File berhasil diupdate dengan Putaran 3:\n1. {path_dl}\n2. {path_d}")
+print(f"File berhasil diupdate dengan Putaran 3:\n1. {path_repo}\n2. {path_dl}")
